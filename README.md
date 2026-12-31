@@ -1,8 +1,8 @@
-# HueDocket
+# Image Color Palette · HueDocket
 
 **Turn an image into ranked color swatches and reusable CSS or JSON tokens.**
 
-[Download ZIP](https://github.com/vbqu/HueDocket/archive/refs/heads/main.zip) · by [vbqu](https://github.com/vbqu) · [MIT](LICENSE)
+[Download ZIP](https://github.com/vbqu/image-color-palette/archive/refs/heads/main.zip) · by [vbqu](https://github.com/vbqu) · [MIT](LICENSE)
 
 ![HueDocket with the built-in example](preview.png)
 
